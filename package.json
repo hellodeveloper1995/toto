@@ -1,0 +1,20 @@
+{
+    "name": "toto",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "start": "node src/server.js",
+        "build": "ncc build src/server.js -o dist",
+        "dev": "node dest/index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "express": "^5.1.0"
+    },
+    "devDependencies": {
+        "@vercel/ncc": "^0.38.3"
+    }
+}
